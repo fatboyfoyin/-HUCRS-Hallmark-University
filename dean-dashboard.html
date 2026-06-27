@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dean Dashboard | HUCRMS</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/dashboard.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+<!-- Sidebar -->
+
+<aside class="sidebar">
+
+<div class="logo-area">
+
+<i class="fa-solid fa-user-tie"></i>
+
+<h2>HUCRMS</h2>
+
+<p>Dean of Students</p>
+
+</div>
+
+<ul>
+
+<li class="active">
+<a href="#"><i class="fa-solid fa-house"></i> Dashboard</a>
+</li>
+
+<li>
+<a href="#"><i class="fa-solid fa-scale-balanced"></i> Disciplinary Cases</a>
+</li>
+
+<li>
+<a href="#"><i class="fa-solid fa-users"></i> Students</a>
+</li>
+
+<li>
+<a href="#"><i class="fa-solid fa-chart-line"></i> Analytics</a>
+</li>
+
+<li>
+<a href="#"><i class="fa-solid fa-file-pdf"></i> Reports</a>
+</li>
+
+<li>
+<a href="index.html"><i class="fa-solid fa-right-from-bracket"></i> Logout</a>
+</li>
+
+</ul>
+
+</aside>
+
+<!-- Main Content -->
+
+<main class="main-content">
+
+<header class="topbar">
+
+<div>
+
+<h1>Dean of Students Dashboard 🎓</h1>
+
+<p>Hallmark University, Ijebu-Itele</p>
+
+</div>
+
+<div class="top-right">
+
+<input type="search" placeholder="Search Student...">
+
+<i class="fa-solid fa-bell"></i>
+
+<img src="images/logo.png" class="avatar">
+
+</div>
+
+</header>
+<section class="stats-grid">
+
+<div class="stat-card">
+
+<i class="fa-solid fa-folder"></i>
+
+<h2>148</h2>
+
+<p>Total Cases</p>
+
+</div>
+
+<div class="stat-card">
+
+<i class="fa-solid fa-triangle-exclamation"></i>
+
+<h2>18</h2>
+
+<p>High Priority</p>
+
+</div>
+
+<div class="stat-card">
+
+<i class="fa-solid fa-scale-balanced"></i>
+
+<h2>11</h2>
+
+<p>Disciplinary Hearings</p>
+
+</div>
+
+<div class="stat-card">
+
+<i class="fa-solid fa-circle-check"></i>
+
+<h2>119</h2>
+
+<p>Closed Cases</p>
+
+</div>
+
+</section>
+<section class="charts">
+
+<div class="chart-card">
+
+<h3>Monthly Cases</h3>
+
+<canvas id="deanChart"></canvas>
+
+</div>
+
+<div class="chart-card">
+
+<h3>Disciplinary Actions</h3>
+
+<canvas id="disciplineChart"></canvas>
+
+</div>
+
+</section>
+<section class="reports-card">
+
+<h2>Escalated Cases</h2>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Case ID</th>
+
+<th>Student</th>
+
+<th>Crime</th>
+
+<th>Severity</th>
+
+<th>Status</th>
+
+<th>Decision</th>
+
+</tr>
+
+</thead>
+
+<tbody id="deanTable">
+
+</tbody>
+
+</table>
+
+</section>
+<section class="info-card">
+
+<h2>Dean's Decision</h2>
+
+<label>Decision</label>
+
+<select>
+
+<option>Warning Letter</option>
+
+<option>Community Service</option>
+
+<option>Suspension</option>
+
+<option>Expulsion</option>
+
+<option>No Action</option>
+
+</select>
+
+<label>Remarks</label>
+
+<textarea rows="6"></textarea>
+
+<button class="save-btn">
+
+Save Decision
+
+</button>
+
+</section>
+
+</main>
+
+</div>
+
+<script src="js/database.js"></script>
+<script src="js/dean.js"></script>
+
+</body>
+
+</html>

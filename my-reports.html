@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>My Reports | HUCRMS</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/dashboard.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+<!-- Sidebar -->
+
+<aside class="sidebar">
+
+<div class="logo-area">
+
+<i class="fa-solid fa-user"></i>
+
+<h2>HUCRMS</h2>
+
+<p>Student Portal</p>
+
+</div>
+
+<ul>
+
+<li>
+
+<a href="student-dashboard.html">
+
+<i class="fa-solid fa-house"></i>
+
+Dashboard
+
+</a>
+
+</li>
+
+<li>
+
+<a href="report-crime.html">
+
+<i class="fa-solid fa-file-circle-plus"></i>
+
+Report Crime
+
+</a>
+
+</li>
+
+<li class="active">
+
+<a href="#">
+
+<i class="fa-solid fa-folder-open"></i>
+
+My Reports
+
+</a>
+
+</li>
+
+<li>
+
+<a href="index.html">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+Logout
+
+</a>
+
+</li>
+
+</ul>
+
+</aside>
+
+<main class="main-content">
+
+<header class="topbar">
+
+<div>
+
+<h1>My Crime Reports</h1>
+
+<p>Track all your submitted reports.</p>
+
+</div>
+
+</header>
+
+<section class="reports-card">
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Case ID</th>
+
+<th>Crime</th>
+
+<th>Location</th>
+
+<th>Status</th>
+
+<th>Officer</th>
+
+</tr>
+
+</thead>
+
+<tbody id="reportTable">
+
+</tbody>
+
+</table>
+
+</section>
+
+</main>
+
+</div>
+
+<script src="js/my-reports.js"></script>
+
+</body>
+
+</html>

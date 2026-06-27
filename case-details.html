@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Case Details | HUCRMS</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/dashboard.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+<!-- Sidebar -->
+
+<aside class="sidebar">
+
+<div class="logo-area">
+
+<i class="fa-solid fa-shield-halved"></i>
+
+<h2>HUCRMS</h2>
+
+<p>CSO Panel</p>
+
+</div>
+
+<ul>
+
+<li><a href="cso-dashboard.html"><i class="fa-solid fa-house"></i> Dashboard</a></li>
+
+<li class="active"><a href="#"><i class="fa-solid fa-folder-open"></i> Case Details</a></li>
+
+<li><a href="#"><i class="fa-solid fa-chart-column"></i> Analytics</a></li>
+
+<li><a href="#"><i class="fa-solid fa-users"></i> Students</a></li>
+
+<li><a href="index.html"><i class="fa-solid fa-right-from-bracket"></i> Logout</a></li>
+
+</ul>
+
+</aside>
+
+<main class="main-content">
+
+<header class="topbar">
+
+<div>
+
+<h1>Crime Report Details</h1>
+
+<p>Case ID : CR001</p>
+
+</div>
+
+</header>
+
+<section class="case-grid">
+
+<div class="info-card">
+
+<h2>Student Information</h2>
+
+<p><strong>Name:</strong> <p><strong>Name:</strong>
+
+<span id="studentName"></span>
+
+</p>
+
+<p><strong>Crime:</strong>
+
+<span id="crimeType"></span>
+
+</p>
+
+<p><strong>Location:</strong>
+
+<span id="crimeLocation"></span>
+
+</p>
+
+<p><strong>Date:</strong>
+
+<span id="crimeDate"></span>
+
+</p>
+
+<p>
+
+<span id="crimeDescription"></span>
+
+</p></p>
+
+<p><strong>Matric No:</strong> HU/CSC/22/001</p>
+
+<p><strong>Department:</strong> Computer Science</p>
+
+<p><strong>Hostel:</strong> Female Hostel</p>
+
+<p><strong>Phone:</strong> 08012345678</p>
+
+</div>
+
+<div class="info-card">
+
+<h2>Incident Details</h2>
+
+<p><strong>Crime:</strong> <p><strong>Name:</strong>
+
+<span id="studentName"></span>
+
+</p>
+
+<p><strong>Crime:</strong>
+
+<span id="crimeType"></span>
+
+</p>
+
+<p><strong>Location:</strong>
+
+<span id="crimeLocation"></span>
+
+</p>
+
+<p><strong>Date:</strong>
+
+<span id="crimeDate"></span>
+
+</p>
+
+<p>
+
+<span id="crimeDescription"></span>
+
+</p>t</p>
+
+<p><strong>Location:</strong> Female Hostel</p>
+
+<p><strong>Date:</strong> 22 June 2026</p>
+
+<p><strong>Time:</strong> 8:30 PM</p>
+
+<p>
+
+A student reported that a laptop and mobile phone were stolen from her room while she attended evening lectures.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="info-card">
+
+<h2>Evidence</h2>
+
+<img src="images/evidence.jpg" class="evidence-image">
+<img src="https://picsum.photos/700/400">
+
+</section>
+
+<section class="info-card">
+
+<h2>Investigation</h2>
+
+<label>Status</label>
+
+<select id="status">
+
+<option>Pending</option>
+
+<option selected>Investigating</option>
+
+<option>Resolved</option>
+
+<option>Rejected</option>
+
+</select>
+
+
+<label>Assign To</label>
+
+<select id="assignedOfficer">
+
+<option value="">Select Officer</option>
+
+<option>Chief Security Officer</option>
+
+<option>Hall Warden - Female Hostel</option>
+
+<option>Hall Warden - Male Hostel</option>
+
+<option>Dean of Students</option>
+
+</select>
+<label>Investigation Notes</label>
+
+<textarea rows="7">
+
+Interviewed the complainant.
+
+Waiting for CCTV footage from the hostel.
+
+Security officers have been assigned.
+
+</textarea>
+
+<button
+class="save-btn"
+onclick="saveCase()">
+
+Save Changes
+
+</button>
+
+</section>
+
+<section class="info-card">
+
+<h2>Case Timeline</h2>
+
+<ul class="timeline">
+
+<li>📄 Report Submitted</li>
+
+<li>👮 Assigned to CSO</li>
+
+<li>📹 CCTV Requested</li>
+
+<li>🔍 Investigation Ongoing</li>
+
+</ul>
+
+</section>
+
+</main>
+
+</div>
+<script src="js/case-details.js"></script>
+</body>
+
+</html>

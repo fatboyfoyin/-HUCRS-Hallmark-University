@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>CSO Dashboard | HUCRMS</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/dashboard.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+<!-- Sidebar -->
+
+<aside class="sidebar">
+
+<div class="logo-area">
+
+<i class="fa-solid fa-shield-halved"></i>
+
+<h2>HUCRMS</h2>
+
+<p>Chief Security Officer</p>
+
+</div>
+
+<ul>
+
+<li class="active">
+<a href="#"><i class="fa-solid fa-house"></i> Dashboard</a>
+</li>
+
+<li>
+<a href="#"><i class="fa-solid fa-folder-open"></i> All Reports</a>
+</li>
+
+<li>
+<a href="#"><i class="fa-solid fa-triangle-exclamation"></i> Emergency Cases</a>
+</li>
+
+<li>
+<a href="#"><i class="fa-solid fa-users"></i> Students</a>
+</li>
+
+<li>
+<a href="#"><i class="fa-solid fa-chart-column"></i> Analytics</a>
+</li>
+
+<li>
+<a href="#"><i class="fa-solid fa-file-lines"></i> Generate Reports</a>
+</li>
+
+<li>
+<a href="#"><i class="fa-solid fa-gear"></i> Settings</a>
+</li>
+
+<li>
+<a href="index.html"><i class="fa-solid fa-right-from-bracket"></i> Logout</a>
+</li>
+
+</ul>
+
+</aside>
+
+<!-- Main -->
+
+<main class="main-content">
+
+<header class="topbar">
+
+<div>
+
+<h1>Welcome, Chief Security Officer 👮</h1>
+
+<p>Hallmark University Crime Reporting System</p>
+
+</div>
+
+<div class="top-right">
+
+<input type="search" placeholder="Search Case ID...">
+
+<i class="fa-solid fa-bell"></i>
+
+<img src="images/logo.png" class="avatar">
+
+</div>
+
+</header>
+
+<section class="stats-grid">
+
+<div class="stat-card">
+
+<i class="fa-solid fa-folder"></i>
+
+<h2>148</h2>
+
+<p>Total Cases</p>
+
+</div>
+
+<div class="stat-card">
+
+<i class="fa-solid fa-clock"></i>
+
+<h2>24</h2>
+
+<p>Pending</p>
+
+</div>
+
+<div class="stat-card">
+
+<i class="fa-solid fa-circle-check"></i>
+
+<h2>102</h2>
+
+<p>Resolved</p>
+
+</div>
+
+<div class="stat-card">
+
+<i class="fa-solid fa-triangle-exclamation"></i>
+
+<h2>22</h2>
+
+<p>Emergency</p>
+
+</div>
+
+</section>
+
+<section class="charts">
+
+<div class="chart-card">
+
+<h3>Monthly Crime Reports</h3>
+
+<canvas id="monthlyChart"></canvas>
+
+</div>
+
+<div class="chart-card">
+
+<h3>Crime Categories</h3>
+
+<canvas id="categoryChart"></canvas>
+
+</div>
+
+</section>
+
+<section class="reports-card">
+
+<h2>Latest Crime Reports</h2>
+<!--
+<table>
+
+<tr>
+
+<th>ID</th>
+
+<th>Student</th>
+
+<th>Crime</th>
+
+<th>Location</th>
+
+<th>Status</th>
+
+<th>Action</th>
+
+</tr>
+
+<tr>
+
+<td>CR001</td>
+
+<td>Justina Okoro</td>
+
+<td>Theft</td>
+
+<td>Female Hostel</td>
+
+<td><span class="pending">Pending</span></td>
+
+<td><button>View</button></td>
+
+</tr>
+
+<tr>
+
+<td>CR002</td>
+
+<td>John David</td>
+
+<td>Harassment</td>
+
+<td>Library</td>
+
+<td><span class="resolved">Resolved</span></td>
+
+<td><button>View</button></td>
+
+</tr>
+
+<tr>
+
+<td>CR003</td>
+
+<td>Grace Musa</td>
+
+<td>Assault</td>
+
+<td>Cafeteria</td>
+
+<td><span class="review">Investigating</span></td>
+
+<td><button>View</button></td>
+
+</tr>
+
+</table> 
+-->
+<table>
+
+<thead>
+
+<tr>
+<th>Case ID</th>
+<th>Student</th>
+<th>Crime</th>
+<th>Location</th>
+<th>Status</th>
+<th>Priority</th>
+<th>Action</th>
+</tr>
+
+</thead>
+<!--
+<tbody>
+    
+
+<tr>
+<td>CR001</td>
+<td>Justina Okoro</td>
+<td>Theft</td>
+<td>Female Hostel</td>
+<td><span class="pending">Pending</span></td>
+<td>🔴 High</td>
+<td><button class="view-btn">View</button></td>
+</tr>
+
+<tr>
+<td>CR002</td>
+<td>John David</td>
+<td>Harassment</td>
+<td>Library</td>
+<td><span class="review">Investigating</span></td>
+<td>🟠 Medium</td>
+<td><button class="view-btn">View</button></td>
+</tr>
+
+<tr>
+<td>CR003</td>
+<td>Grace Musa</td>
+<td>Assault</td>
+<td>Cafeteria</td>
+<td><span class="resolved">Resolved</span></td>
+<td>🟢 Low</td>
+<td><button class="view-btn">View</button></td>
+</tr>
+
+</tbody>
+-->
+<tbody id="csoReportTable">
+
+</tbody>
+
+</table>
+<section class="quick-actions">
+
+<div class="action-card">
+    <i class="fa-solid fa-user-shield"></i>
+    <h3>Assign Case</h3>
+    <p>Assign investigations to Hall Wardens.</p>
+</div>
+
+<div class="action-card">
+    <i class="fa-solid fa-file-circle-check"></i>
+    <h3>Update Status</h3>
+    <p>Mark cases as Pending, Investigating or Resolved.</p>
+</div>
+
+<div class="action-card">
+    <i class="fa-solid fa-file-pdf"></i>
+    <h3>Generate Report</h3>
+    <p>Export case summaries for management.</p>
+</div>
+
+<div class="action-card">
+    <i class="fa-solid fa-bell"></i>
+    <h3>Emergency Alerts</h3>
+    <p>View high-priority incidents immediately.</p>
+</div>
+
+</section>
+</section>
+
+</main>
+
+</div>
+
+<script src="js/database.js"></script>
+<script src="js/cso.js"></script>
+
+</body>
+
+</html>

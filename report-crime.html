@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Report Crime | HUCRMS</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/dashboard.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+<!-- Sidebar -->
+
+<aside class="sidebar">
+
+<div class="logo-area">
+
+<i class="fa-solid fa-user-shield"></i>
+
+<h2>HUCRMS</h2>
+
+<p>Student Portal</p>
+
+</div>
+
+<ul>
+
+<li>
+<a href="student-dashboard.html">
+<i class="fa-solid fa-house"></i>
+Dashboard
+</a>
+</li>
+
+<li class="active">
+<a href="#">
+<i class="fa-solid fa-file-circle-plus"></i>
+Report Crime
+</a>
+</li>
+
+<li>
+<a href="my-reports.html">
+<i class="fa-solid fa-folder-open"></i>
+My Reports
+</a>
+</li>
+
+<li>
+<a href="index.html">
+<i class="fa-solid fa-right-from-bracket"></i>
+Logout
+</a>
+</li>
+
+</ul>
+
+</aside>
+
+<!-- MAIN -->
+
+<main class="main-content">
+
+<header class="topbar">
+
+<div>
+
+<h1>Report an Incident</h1>
+
+<p>Hallmark University Crime Reporting System</p>
+
+</div>
+
+</header>
+
+<form id="crimeForm" class="report-form">
+
+<label>Full Name</label>
+<input type="text" id="name" required>
+
+<label>Matric Number</label>
+<input type="text" id="matric" required>
+
+<label>Department</label>
+<input type="text" id="department" required>
+
+<label>Crime Category</label>
+
+<select id="crime">
+
+<option>Theft</option>
+
+<option>Assault</option>
+
+<option>Harassment</option>
+
+<option>Cultism</option>
+
+<option>Drug Abuse</option>
+
+<option>Vandalism</option>
+
+<option>Others</option>
+
+</select>
+
+<label>Location</label>
+
+<input type="text" id="location">
+
+<label>Date</label>
+
+<input type="date" id="date">
+
+<label>Time</label>
+
+<input type="time" id="time">
+
+<label>Description</label>
+
+<textarea id="description" rows="6"></textarea>
+<label>Level</label>
+
+<select id="level">
+
+<option>100 Level</option>
+<option>200 Level</option>
+<option>300 Level</option>
+<option>400 Level</option>
+
+</select>
+<label>Severity</label>
+
+<select id="severity">
+
+<option>Low</option>
+
+<option>Medium</option>
+
+<option>High</option>
+
+<option>Critical</option>
+
+</select>
+<label>Witness Name (Optional)</label>
+
+<input type="text" id="witness">
+
+<label>Suspect Name (Optional)</label>
+
+<input type="text" id="suspect">
+
+<label>Hostel</label>
+
+<select id="hostel">
+
+<option>Male Hostel A</option>
+
+<option>Male Hostel B</option>
+
+<option>Female Hostel A</option>
+
+<option>Female Hostel B</option>
+
+<option>Off Campus</option>
+
+</select>
+
+<label>Evidence Type</label>
+
+<select id="evidence">
+
+<option>Photo</option>
+
+<option>Video</option>
+
+<option>Audio</option>
+
+<option>Document</option>
+
+<option>None</option>
+
+</select>
+<label>Upload Evidence</label>
+
+<input type="file" id="evidenceFile">
+
+<button type="submit">
+
+Submit Report
+
+</button>
+
+</form>
+
+</main>
+
+</div>
+
+<script src="js/report.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Officials Login | HUCRMS</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body class="login-page">
+
+<div class="login-container">
+
+<div class="login-card">
+
+<div class="login-logo">
+
+<i class="fa-solid fa-user-shield"></i>
+
+<h2>HUCRMS</h2>
+
+<p>Hallmark University, Ijebu-Itele</p>
+
+</div>
+
+<h3>Officials Login</h3>
+
+<form onsubmit="loginOfficial(); return false;">
+    
+
+<div class="input-box">
+
+<i class="fa-solid fa-user-tag"></i>
+
+<select id="role" required>
+
+<option value="">Select Role</option>
+
+<option value="cso">Chief Security Officer (CSO)</option>
+
+<option value="warden">Hall Warden</option>
+
+<option value="dean">Dean of Students</option>
+
+</select>
+
+</div>
+
+<div class="input-box">
+
+<i class="fa-solid fa-user"></i>
+
+<input
+type="text"
+id="username"
+placeholder="Username"
+required>
+
+</div>
+
+<div class="input-box">
+
+<i class="fa-solid fa-lock"></i>
+
+<input
+type="password"
+id="password"
+placeholder="Password"
+required>
+
+</div>
+
+<button type="submit">
+
+Login
+
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+<script src="js/auth.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Hall Warden Dashboard</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="stylesheet" href="css/dashboard.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+<aside class="sidebar">
+
+<div class="logo-area">
+
+<i class="fa-solid fa-building-user"></i>
+
+<h2>HUCRMS</h2>
+
+<p>Hall Warden</p>
+
+</div>
+
+<ul>
+
+<li class="active">
+
+<a href="#">
+
+<i class="fa-solid fa-house"></i>
+
+Dashboard
+
+</a>
+
+</li>
+
+<li>
+
+<a href="#">
+
+<i class="fa-solid fa-bed"></i>
+
+Hostel Reports
+
+</a>
+
+</li>
+
+<li>
+
+<a href="#">
+
+<i class="fa-solid fa-users"></i>
+
+Students
+
+</a>
+
+</li>
+
+<li>
+
+<a href="#">
+
+<i class="fa-solid fa-bullhorn"></i>
+
+Announcements
+
+</a>
+
+</li>
+
+<li>
+
+<a href="index.html">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+Logout
+
+</a>
+
+</li>
+
+</ul>
+
+</aside>
+
+<main class="main-content">
+
+<header class="topbar">
+
+<div>
+
+<h1>Welcome Hall Warden 👮</h1>
+
+<p>Female Hostel Security Management</p>
+
+</div>
+
+</header>
+
+<section class="stats-grid">
+
+<div class="stat-card">
+
+<i class="fa-solid fa-bed"></i>
+
+<h2>45</h2>
+
+<p>Hostel Residents</p>
+
+</div>
+
+<div class="stat-card">
+
+<i class="fa-solid fa-folder"></i>
+
+<h2>12</h2>
+
+<p>Hostel Cases</p>
+
+</div>
+
+<div class="stat-card">
+
+<i class="fa-solid fa-clock"></i>
+
+<h2>4</h2>
+
+<p>Pending</p>
+
+</div>
+
+<div class="stat-card">
+
+<i class="fa-solid fa-circle-check"></i>
+
+<h2>8</h2>
+
+<p>Resolved</p>
+
+</div>
+
+</section>
+
+<section class="reports-card">
+
+<h2>Hostel Crime Reports</h2>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Student</th>
+
+<th>Crime</th>
+
+<th>Room</th>
+
+<th>Status</th>
+
+<th>Action</th>
+
+</tr>
+
+</thead>
+
+<tbody id="wardenTable">
+
+</tbody>
+
+</table>
+
+</section>
+
+<section class="info-card">
+
+<h2>Security Announcement</h2>
+
+<textarea rows="5"
+placeholder="Type hostel security announcement..."></textarea>
+
+<button class="save-btn">
+
+Post Announcement
+
+</button>
+
+</section>
+
+</main>
+
+</div>
+
+<script src="js/database.js"></script>
+<script src="js/warden.js"></script>
+
+</body>
+
+</html>
